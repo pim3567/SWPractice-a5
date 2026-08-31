@@ -1,0 +1,9 @@
+.github/
+__tests__/
+autogrades.js
+
+# ignore all node_modules
+node_modules/*
+
+# ignore config files
+config/config.env
